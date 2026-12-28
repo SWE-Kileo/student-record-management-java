@@ -1,6 +1,6 @@
 # Student Record Management System
 
-A console-based Java application for managing student records, written for Programming 1 (Unit 3).
+A console-based Java application for managing student records.
 
 ## Features
 
